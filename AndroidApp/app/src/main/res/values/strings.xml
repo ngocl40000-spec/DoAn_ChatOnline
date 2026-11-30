@@ -1,0 +1,26 @@
+
+<resources>
+    <string name="app_name">Trò chuyện trực tuyến</string>
+
+    <!-- Giao diện đăng nhập -->
+    <string name="login_app_title">TRÒ CHUYỆN TRỰC TUYẾN</string>
+    <string name="login_app_subtitle">Kết nối mọi người, mọi lúc, mọi nơi</string>
+    <string name="login_heading">Đăng nhập</string>
+    <string name="login_description">Chào mừng bạn quay trở lại!</string>
+    <string name="login_email_hint">Nhập địa chỉ email</string>
+    <string name="login_password_hint">Nhập mật khẩu</string>
+    <string name="login_button">ĐĂNG NHẬP</string>
+    <string name="login_go_register">Chưa có tài khoản? Đăng ký</string>
+
+    <!-- Giao diện đăng ký -->
+    <string name="register_app_title">TRÒ CHUYỆN TRỰC TUYẾN</string>
+    <string name="register_app_subtitle">Kết nối mọi người, mọi lúc, mọi nơi</string>
+    <string name="register_heading">Tạo tài khoản</string>
+    <string name="register_description">Tạo tài khoản để bắt đầu trò chuyện với bạn bè.</string>
+    <string name="register_full_name_hint">Nhập họ và tên</string>
+    <string name="register_email_hint">Nhập địa chỉ email</string>
+    <string name="register_password_hint">Nhập mật khẩu</string>
+    <string name="register_confirm_password_hint">Xác nhận mật khẩu</string>
+    <string name="register_button">ĐĂNG KÝ</string>
+    <string name="register_go_login">Đã có tài khoản? Đăng nhập</string>
+</resources>

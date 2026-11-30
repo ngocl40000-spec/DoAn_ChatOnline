@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FC"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="32dp"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/register_app_title"
+            android:textColor="#1D4ED8"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/register_app_subtitle"
+            android:textColor="#334155"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="32dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/register_heading"
+            android:textColor="#0F172A"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/register_description"
+            android:textColor="#334155"
+            android:textSize="14sp"
+            android:layout_marginBottom="22dp" />
+
+        <EditText
+            android:id="@+id/edtFullName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/register_full_name_hint"
+            android:inputType="textPersonName"
+            android:autofillHints="name"
+            android:textColor="#0F172A"
+            android:textColorHint="#475569"
+            android:textSize="15sp"
+            android:padding="14dp"
+            android:backgroundTint="#2563EB"
+            android:singleLine="true" />
+
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/register_email_hint"
+            android:inputType="textEmailAddress"
+            android:autofillHints="emailAddress"
+            android:textColor="#0F172A"
+            android:textColorHint="#475569"
+            android:textSize="15sp"
+            android:padding="14dp"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#2563EB"
+            android:singleLine="true" />
+
+        <EditText
+            android:id="@+id/edtPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/register_password_hint"
+            android:inputType="textPassword"
+            android:autofillHints="newPassword"
+            android:textColor="#0F172A"
+            android:textColorHint="#475569"
+            android:textSize="15sp"
+            android:padding="14dp"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#2563EB"
+            android:singleLine="true" />
+
+        <EditText
+            android:id="@+id/edtConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/register_confirm_password_hint"
+            android:inputType="textPassword"
+            android:autofillHints="newPassword"
+            android:textColor="#0F172A"
+            android:textColorHint="#475569"
+            android:textSize="15sp"
+            android:padding="14dp"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#2563EB"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/register_button"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#1D4ED8"
+            android:layout_marginTop="26dp" />
+
+        <TextView
+            android:id="@+id/tvGoLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/register_go_login"
+            android:textColor="#1D4ED8"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="18dp"
+            android:padding="10dp" />
+
+    </LinearLayout>
+</ScrollView>
